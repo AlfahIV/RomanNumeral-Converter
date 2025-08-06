@@ -1,0 +1,69 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: black;
+}
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  height: 100vh;
+}
+#container {
+  width: 100%;
+  height: 90%;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.number,
+.numerals {
+  width: 50%;
+  height: 100%;
+  margin: 0 auto;
+  background-color: aquamarine;
+  padding: 20px;
+  border-radius: 8px;
+}
+.number {
+  background-color: darkslategray;
+}
+.center {
+  width: 80%;
+  margin: 0 auto;
+  text-align: center;
+}
+#container h1 {
+  margin-bottom: clamp(20px, 5vh, 100px);
+  font-size: clamp(1.2rem, 3vw, 3rem);
+  text-align: center;
+}
+#container input {
+  width: clamp(200px, 50%, 400px);
+  padding: clamp(4px, .3vw, 5px) clamp(10px, .8vw, 8px);
+  border-radius: 6px;
+}
+
+#convert,
+#convertt {
+  width: clamp(120px, 40%, 300px);
+  padding: 10px;
+  display: block;
+  margin: 0 auto;
+  font-size: clamp(0.8rem, 2vw, 1.2rem);
+  margin-top: 40px;
+  background-color: darkslategray;
+}
+
+@media (max-width: 540px) {
+  #container {
+    flex-direction: column;
+  }
+  .number,
+  .numerals {
+    width: 100%;
+  }
+}
